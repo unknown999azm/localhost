@@ -1,0 +1,158 @@
+import type { NewsArticle } from "@/types";
+
+export const newsArticles: NewsArticle[] = [
+  {
+    id: "nw-01",
+    slug: "azm-launches-digital-platform",
+    title: { ar: "نادي عزم يطلق منصته الرقمية الموحدة", en: "Azm Club Launches Its Unified Digital Platform" },
+    excerpt: {
+      ar: "خطوة جديدة نحو الرقمنة الكاملة لعمليات النادي بمنصة تجمع الموقع العام ولوحة التحكم التشغيلية.",
+      en: "A new step toward fully digitizing club operations with a platform combining the public site and operations dashboard.",
+    },
+    content: {
+      ar: "أعلن نادي عزم عن إطلاق مرحلته الأولى من المنصة الرقمية الموحدة، والتي تهدف إلى تعزيز الشفافية وتسهيل متابعة المشاريع والمؤشرات لجميع أعضاء النادي واللجان.",
+      en: "Azm Club announced the launch of the first phase of its unified digital platform, aimed at improving transparency and making it easier for all members and committees to track projects and KPIs.",
+    },
+    category: { ar: "إعلانات", en: "Announcements" },
+    publishDate: "2026-07-01",
+    authorId: "m-06",
+    coverImage: "",
+    tags: ["رقمنة", "تقنية"],
+    featured: true,
+  },
+  {
+    id: "nw-02",
+    slug: "four-new-strategic-partners",
+    title: { ar: "عزم يوقّع مع أربع جهات راعية استراتيجية جديدة", en: "Azm Signs Four New Strategic Sponsors" },
+    excerpt: {
+      ar: "توسيع شبكة الشراكات دعمًا لخطة النادي التشغيلية لعام 2026.",
+      en: "Expanding the partnership network in support of the club's 2026 operating plan.",
+    },
+    content: {
+      ar: "وقّعت لجنة الشراكات والرعاية اتفاقيات تعاون مع أربع جهات جديدة تشمل قطاعات التقنية والتعليم والاستشارات، بما يعزز الموارد المتاحة لمبادرات النادي.",
+      en: "The Partnerships & Sponsorship Committee signed agreements with four new organizations spanning technology, education, and consulting, strengthening resources available for club initiatives.",
+    },
+    category: { ar: "شراكات", en: "Partnerships" },
+    publishDate: "2026-06-20",
+    authorId: "m-05",
+    coverImage: "",
+    tags: ["شراكات", "رعاية"],
+    featured: true,
+  },
+  {
+    id: "nw-03",
+    slug: "onboarding-program-completes",
+    title: { ar: "اكتمال مشروع برنامج التأهيل 2.0", en: "Onboarding Program 2.0 Reaches Completion" },
+    excerpt: {
+      ar: "خفض مدة تأهيل الأعضاء الجدد إلى النصف مع رفع مستوى الرضا.",
+      en: "Cutting new-member onboarding time in half while raising satisfaction.",
+    },
+    content: {
+      ar: "أعلنت لجنة تطوير الكفاءات عن اكتمال مشروع برنامج التأهيل 2.0 بنجاح، محققةً خفض مدة التأهيل من 60 إلى 30 يومًا وتحسين تقييم رضا الأعضاء الجدد.",
+      en: "The Talent Development Committee announced the successful completion of Onboarding Program 2.0, cutting the onboarding timeline from 60 to 30 days and improving new-member satisfaction scores.",
+    },
+    category: { ar: "تطوير الكفاءات", en: "Talent Development" },
+    publishDate: "2026-06-10",
+    authorId: "m-07",
+    coverImage: "",
+    tags: ["تأهيل"],
+    featured: false,
+  },
+  {
+    id: "nw-04",
+    slug: "annual-conference-registration-open",
+    title: { ar: "فتح باب التسجيل في المؤتمر السنوي للتميز التشغيلي", en: "Registration Opens for the Annual Operational Excellence Conference" },
+    excerpt: {
+      ar: "التسجيل متاح الآن لأكبر فعالية سنوية ينظمها النادي.",
+      en: "Registration is now open for the club's biggest annual event.",
+    },
+    content: {
+      ar: "فتحت لجنة الفعاليات باب التسجيل في المؤتمر السنوي للتميز التشغيلي المقرر انعقاده في نوفمبر، بمشاركة نخبة من المتحدثين في الحوكمة والتميز المؤسسي.",
+      en: "The Events Committee opened registration for the Annual Operational Excellence Conference, scheduled for November, featuring leading speakers in governance and institutional excellence.",
+    },
+    category: { ar: "فعاليات", en: "Events" },
+    publishDate: "2026-06-01",
+    authorId: "m-08",
+    coverImage: "",
+    tags: ["مؤتمرات", "فعاليات"],
+    featured: true,
+  },
+  {
+    id: "nw-05",
+    slug: "brand-refresh-unveiled",
+    title: { ar: "الكشف عن الهوية البصرية الجديدة للنادي", en: "New Club Visual Identity Unveiled" },
+    excerpt: {
+      ar: "هوية بصرية جديدة تعكس فلسفة العمل المؤسسية للنادي.",
+      en: "A new visual identity reflecting the club's institutional operating philosophy.",
+    },
+    content: {
+      ar: "كشفت لجنة التسويق والإعلام عن الهوية البصرية الجديدة للنادي بعد أشهر من العمل، لتشمل شعارًا محدثًا ونظام ألوان ومحتوى بصري موحد لجميع القنوات.",
+      en: "The Marketing & Media Committee unveiled the club's new visual identity after months of work, including an updated logo, color system, and unified visual content across all channels.",
+    },
+    category: { ar: "العلامة التجارية", en: "Brand" },
+    publishDate: "2026-01-05",
+    authorId: "m-06",
+    coverImage: "",
+    tags: ["علامة تجارية"],
+    featured: false,
+  },
+  {
+    id: "nw-06",
+    slug: "risk-register-milestone",
+    title: { ar: "تحديث سجل المخاطر المؤسسي يصل إلى 60% من الإنجاز", en: "Enterprise Risk Register Update Reaches 60% Completion" },
+    excerpt: {
+      ar: "تقدم ملموس في توحيد بيانات المخاطر رغم بعض التحديات.",
+      en: "Solid progress consolidating risk data despite a few challenges.",
+    },
+    content: {
+      ar: "حققت لجنة الحوكمة والجودة تقدمًا في مشروع نظام تتبع المخاطر المؤسسي، مع استمرار العمل على معالجة تحديات توحيد البيانات القادمة من مصادر متعددة.",
+      en: "The Governance & Quality Committee made progress on the Enterprise Risk Tracking System project, while continuing to work through challenges consolidating data from multiple sources.",
+    },
+    category: { ar: "الحوكمة والجودة", en: "Governance & Quality" },
+    publishDate: "2026-05-18",
+    authorId: "m-03",
+    coverImage: "",
+    tags: ["مخاطر", "حوكمة"],
+    featured: false,
+  },
+  {
+    id: "nw-07",
+    slug: "mentorship-program-first-cohort",
+    title: { ar: "انطلاق الدفعة الأولى من برنامج الإرشاد المهني", en: "First Cohort of the Mentorship Program Launches" },
+    excerpt: {
+      ar: "25 عضوًا جديدًا ينضمون إلى برنامج الإرشاد المهني مع موجّهين من الخريجين.",
+      en: "25 new members join the mentorship program with alumni mentors.",
+    },
+    content: {
+      ar: "أطلقت لجنة تطوير الكفاءات الدفعة الأولى من برنامج الإرشاد المهني، حيث تم ربط 25 عضوًا جديدًا بموجّهين من الأعضاء ذوي الخبرة والخريجين.",
+      en: "The Talent Development Committee launched the first cohort of the mentorship program, pairing 25 new members with experienced members and alumni mentors.",
+    },
+    category: { ar: "تطوير الكفاءات", en: "Talent Development" },
+    publishDate: "2026-03-01",
+    authorId: "m-07",
+    coverImage: "",
+    tags: ["إرشاد", "تأهيل"],
+    featured: false,
+  },
+  {
+    id: "nw-08",
+    slug: "committee-performance-q2-results",
+    title: { ar: "نتائج أداء اللجان للربع الثاني 2026", en: "Committee Performance Results — Q2 2026" },
+    excerpt: {
+      ar: "لجنة الفعاليات تتصدر بمعدل أداء 92% خلال الربع الثاني.",
+      en: "The Events Committee leads with a 92% performance score in Q2.",
+    },
+    content: {
+      ar: "أصدر المكتب التشغيلي تقرير أداء اللجان للربع الثاني من عام 2026، والذي أظهر تحسنًا عامًا في الالتزام بمؤشرات الأداء الرئيسية عبر جميع اللجان السبع.",
+      en: "The operations office published the committee performance report for Q2 2026, showing overall improvement in KPI adherence across all seven committees.",
+    },
+    category: { ar: "الأداء", en: "Performance" },
+    publishDate: "2026-07-05",
+    authorId: "m-02",
+    coverImage: "",
+    tags: ["أداء", "تقارير"],
+    featured: false,
+  },
+];
+
+export const getNewsBySlug = (slug: string) => newsArticles.find((n) => n.slug === slug);
